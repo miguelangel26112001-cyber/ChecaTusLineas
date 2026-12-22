@@ -1,0 +1,27 @@
+{
+  "name": "checatuslineas",
+  "version": "1.0.0",
+  "description": "Automatización de consultas de líneas móviles por RUC en el portal Osiptel (ChecaTusLíneas) con Patchright/Chrome CDP.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@12.30.1",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.30.1",
+      "onFail": "download"
+    }
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "patchright": "^1.66.1"
+  }
+}

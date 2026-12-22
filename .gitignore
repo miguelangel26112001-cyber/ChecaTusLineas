@@ -1,0 +1,5 @@
+node_modules/
+resultados_Osiptel/
+Excels/*.xlsx
+.env
+*.log
